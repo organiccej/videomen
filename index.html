@@ -3,27 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>비디오맨 (VIDEOMEN) | 무파손 개문 · 도어락 · 비디오폰 무선연동 전문 설치</title>
-  <meta name="description" content="서울·경기·인천 전 지역 출장. 무파손 도어락 개문, 신규 디지털 도어락 설치, 아파트·빌라 비디오폰 교체 및 무선연동 전문. 문 사진과 모델명 전송 시 즉시 정찰제 견적 안내." />
-  <meta name="keywords" content="도어락설치, 무파손개문, 비디오폰설치, 월패드교체, 도어락비디오폰연동, 코맥스, 코콤, 삼성도어락, 직방도어락, 게이트맨, 솔리티, 비디오맨" />
+  <title>VIDEOMEN | 무파손 개문 · 도어락 · 비디오폰 무선연동 엔지니어링</title>
+  <meta name="description" content="서울·경기·인천 전 지역 출장. 문 손상 없는 비파괴 개문, 프리미엄 디지털 도어락 정밀 시공, 아파트·빌라 비디오폰 교체 및 문열림 무선연동 전문." />
+  <meta name="keywords" content="무파손개문, 도어락설치, 비디오폰교체, 월패드설치, 도어락비디오폰연동, 코맥스, 코콤, 삼성도어락, 직방도어락, 게이트맨, 솔리티, 비디오맨" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://organiccej.github.io/videomen/" />
 
+  <!-- 브라우저 탭 파비콘 (SVG + 인라인 백업) -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181B'/%3E%3Cpath d='M19 20L32 45L45 20' fill='none' stroke='%23F8F7F4' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='23' r='3.5' fill='%23B48E55'/%3E%3C/svg%3E" />
+
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="비디오맨 (VIDEOMEN) | 무파손 개문 · 도어락 · 비디오폰 연동 전문" />
-  <meta property="og:description" content="문 사진과 희망 모델명만 보내주세요. 추가 요금 없는 투명한 정찰제 견적을 바로 안내해 드립니다." />
+  <meta property="og:title" content="VIDEOMEN | 무파손 개문 · 도어락 · 비디오폰 연동 전문" />
+  <meta property="og:description" content="현장 진단부터 비파괴 개문, 도어락·비디오폰 무선연동까지. 문 사진과 제품명 전송 시 투명한 정찰제 견적을 안내합니다." />
   <meta property="og:url" content="https://organiccej.github.io/videomen/" />
 
-  <!-- 구조화 데이터 (LocalBusiness SEO) -->
+  <!-- 구조화 데이터 -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Locksmith",
-    "name": "비디오맨 (VIDEOMEN)",
+    "name": "VIDEOMEN (비디오맨)",
     "url": "https://organiccej.github.io/videomen/",
     "telephone": "010-8145-5425",
-    "description": "무파손 도어락 개문, 디지털 도어락 설치, 아파트 및 빌라 비디오폰 교체 및 문열림 무선연동 전문 시공",
+    "description": "비파괴 도어락 개문, 디지털 도어락 정밀 설치, 세대 비디오폰·월패드 교체 및 문열림 무선연동 전문 엔지니어링",
     "areaServed": [
       { "@type": "City", "name": "서울특별시" },
       { "@type": "AdministrativeArea", "name": "경기도" },
@@ -33,521 +37,650 @@
   }
   </script>
 
+  <!-- Pretendard & Serif Font -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
   <style>
     :root {
-      --bg-dark: #0f172a;
-      --bg-card: #1e293b;
-      --bg-light: #f8fafc;
-      --accent: #f59e0b;
-      --accent-hover: #d97706;
-      --primary: #2563eb;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --border: #e2e8f0;
+      --bg-base: #F7F6F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #EFECE6;
+      --bg-dark: #161615;
+      --text-primary: #1A1A19;
+      --text-secondary: #575652;
+      --text-muted: #888680;
+      --accent-bronze: #9C7A47;
+      --accent-bronze-light: #C5A46D;
+      --border-hairline: #E2DFD7;
+      --border-strong: #C9C4B8;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      color: var(--text-main);
-      background-color: #ffffff;
-      line-height: 1.6;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.7;
+      letter-spacing: -0.015em;
       word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
     }
 
     a {
-      text-decoration: none;
       color: inherit;
+      text-decoration: none;
     }
 
-    /* Header */
+    /* Navigation */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(15, 23, 42, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      color: #fff;
+      background: rgba(247, 246, 242, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-hairline);
     }
 
-    .nav-inner {
-      max-width: 1100px;
+    .nav-wrap {
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 18px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
 
-    .logo {
-      font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: -0.5px;
+    .brand {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 12px;
     }
 
-    .logo span {
-      color: var(--accent);
-    }
-
-    .nav-cta {
-      background: var(--accent);
-      color: #0f172a;
-      font-weight: 700;
-      padding: 8px 16px;
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      background: var(--bg-dark);
       border-radius: 6px;
-      font-size: 0.95rem;
-      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .nav-cta:hover {
-      background: var(--accent-hover);
+    .brand-text {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      border-left: 1px solid var(--border-strong);
+      padding-left: 12px;
+      letter-spacing: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-tel {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--bg-surface);
+      background: var(--bg-dark);
+      padding: 10px 18px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+      transition: background 0.2s;
+    }
+
+    .nav-tel:hover {
+      background: #2E2E2C;
     }
 
     /* Hero Section */
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      padding: 72px 20px 80px;
-      text-align: center;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 84px 24px 72px;
+      border-bottom: 1px solid var(--border-hairline);
     }
 
-    .hero-badge {
-      display: inline-block;
-      background: rgba(245, 158, 11, 0.18);
-      color: var(--accent);
-      border: 1px solid rgba(245, 158, 11, 0.4);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 18px;
+    .hero-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-bronze);
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 48px;
+      align-items: end;
     }
 
     .hero h1 {
-      font-size: clamp(1.85rem, 4vw, 2.75rem);
-      font-weight: 800;
-      line-height: 1.3;
-      margin-bottom: 18px;
-      letter-spacing: -0.02em;
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      font-weight: 600;
+      line-height: 1.26;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
     }
 
-    .hero h1 em {
-      font-style: normal;
-      color: var(--accent);
+    .hero-right p {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+      line-height: 1.75;
     }
 
-    .hero p {
-      max-width: 640px;
-      margin: 0 auto 32px;
-      color: #cbd5e1;
-      font-size: 1.05rem;
-    }
-
-    .hero-btns {
+    .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
       gap: 12px;
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #0f172a;
-      font-weight: 800;
-      padding: 15px 28px;
-      border-radius: 8px;
-      font-size: 1.05rem;
+    .btn-dark {
+      background: var(--bg-dark);
+      color: var(--bg-surface);
+      padding: 14px 24px;
+      font-size: 0.93rem;
+      font-weight: 500;
+      border-radius: 4px;
+      transition: 0.2s;
       display: inline-flex;
       align-items: center;
       gap: 8px;
+    }
+
+    .btn-dark:hover {
+      background: #2D2D2B;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      padding: 14px 24px;
+      font-size: 0.93rem;
+      font-weight: 500;
+      border-radius: 4px;
       transition: 0.2s;
     }
 
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      transform: translateY(-1px);
+    .btn-outline:hover {
+      border-color: var(--text-primary);
+      background: var(--bg-surface);
     }
 
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.1);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      font-weight: 700;
-      padding: 15px 28px;
-      border-radius: 8px;
-      font-size: 1.05rem;
-      transition: 0.2s;
-    }
-
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.18);
-    }
-
-    /* Section Common */
-    section {
-      padding: 68px 20px;
-    }
-
-    .container {
-      max-width: 1100px;
+    /* Trust Metrics Strip */
+    .metrics {
+      max-width: 1160px;
       margin: 0 auto;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 44px;
-    }
-
-    .section-tag {
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 0.88rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      display: block;
-      margin-bottom: 8px;
-    }
-
-    .section-title {
-      font-size: clamp(1.5rem, 3vw, 2.1rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
-
-    .section-desc {
-      color: var(--text-muted);
-      font-size: 1rem;
-    }
-
-    /* Core Services Grid */
-    .services-grid {
+      padding: 36px 24px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .metric-item {
+      border-left: 1px solid var(--border-hairline);
+      padding-left: 20px;
+    }
+
+    .metric-item:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    .metric-val {
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    /* Common Section Layout */
+    .section {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 84px 24px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 48px;
       gap: 24px;
     }
 
-    .service-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-      transition: 0.2s;
+    .section-num {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--accent-bronze);
+      display: block;
+      margin-bottom: 10px;
     }
 
-    .service-card:hover {
-      border-color: var(--primary);
-      transform: translateY(-3px);
+    .section-title {
+      font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+      font-weight: 600;
+      letter-spacing: -0.025em;
     }
 
-    .service-num {
-      display: inline-block;
-      background: #eff6ff;
-      color: var(--primary);
-      font-weight: 800;
-      font-size: 0.85rem;
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 14px;
+    .section-sub {
+      max-width: 440px;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
     }
 
-    .service-card h3 {
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-
-    .service-card p {
-      color: var(--text-muted);
-      font-size: 0.96rem;
-      margin-bottom: 16px;
-    }
-
-    .service-list {
-      list-style: none;
-      border-top: 1px solid var(--border);
-      padding-top: 14px;
-    }
-
-    .service-list li {
-      font-size: 0.92rem;
-      color: #334155;
-      margin-bottom: 6px;
-      padding-left: 16px;
-      position: relative;
-    }
-
-    .service-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: var(--primary);
-      font-weight: 800;
-    }
-
-    /* Portfolio Section (4~5 Photos) */
-    .portfolio-sec {
-      background: var(--bg-light);
-    }
-
-    .portfolio-grid {
+    /* 01. Engineering Services */
+    .service-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border-hairline);
+      border: 1px solid var(--border-hairline);
     }
 
-    .photo-card {
-      background: #ffffff;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border);
+    .service-box {
+      background: var(--bg-surface);
+      padding: 40px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
-    .photo-box {
+    .service-index {
+      font-size: 0.8rem;
+      color: var(--accent-bronze);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .service-box h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+
+    .service-box p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+      line-height: 1.7;
+    }
+
+    .spec-list {
+      list-style: none;
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 18px;
+    }
+
+    .spec-list li {
+      font-size: 0.88rem;
+      color: var(--text-primary);
+      padding: 5px 0;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .spec-list li::before {
+      content: "—";
+      color: var(--accent-bronze);
+      font-weight: 600;
+    }
+
+    /* 02. Field Archive (4~5 Photos) */
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .archive-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .archive-card.featured {
+      grid-column: span 2;
+    }
+
+    .archive-img {
       width: 100%;
-      aspect-ratio: 4 / 3;
-      background: #e2e8f0;
+      aspect-ratio: 16 / 10;
+      background: var(--bg-subtle);
+      overflow: hidden;
+      position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
-      position: relative;
     }
 
-    .photo-box img {
+    .archive-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
+      transition: transform 0.5s ease;
     }
 
-    .photo-caption {
-      padding: 14px 16px;
+    .archive-card:hover .archive-img img {
+      transform: scale(1.02);
     }
 
-    .photo-caption strong {
+    .archive-meta {
+      padding: 20px 22px;
+    }
+
+    .archive-tag {
+      font-size: 0.76rem;
+      color: var(--accent-bronze);
+      font-weight: 600;
+      letter-spacing: 0.06em;
       display: block;
-      font-size: 0.98rem;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
-    .photo-caption span {
+    .archive-meta h4 {
+      font-size: 1.04rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .archive-meta p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* 03. Transparent Pricing & Photo Quote */
+    .pricing-layout {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .rate-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--bg-surface);
+      border-top: 2px solid var(--bg-dark);
+    }
+
+    .rate-table th,
+    .rate-table td {
+      padding: 18px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.92rem;
+    }
+
+    .rate-table th {
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      font-size: 0.84rem;
+    }
+
+    .rate-price {
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      text-align: right !important;
+    }
+
+    .rate-note {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Photo Estimate Card */
+    .estimate-panel {
+      background: var(--bg-dark);
+      color: var(--bg-surface);
+      padding: 36px 32px;
+      border-radius: 4px;
+    }
+
+    .estimate-panel .panel-eyebrow {
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      color: var(--accent-bronze-light);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .estimate-panel h3 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    .estimate-panel p {
+      font-size: 0.9rem;
+      color: #B8B6AE;
+      margin-bottom: 24px;
+    }
+
+    .step-box {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 18px 0;
+      margin-bottom: 24px;
+    }
+
+    .step-row {
+      display: flex;
+      gap: 12px;
+      font-size: 0.89rem;
+      margin-bottom: 10px;
+      color: #E7E5DF;
+    }
+
+    .step-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-row span {
+      color: var(--accent-bronze-light);
+      font-weight: 600;
+      min-width: 24px;
+    }
+
+    .panel-tel {
+      display: block;
+      font-size: 1.55rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+    }
+
+    .panel-btn-primary {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent-bronze);
+      color: #FFFFFF;
+      padding: 14px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      transition: 0.2s;
+    }
+
+    .panel-btn-primary:hover {
+      background: #87683A;
+    }
+
+    .panel-btn-sub {
+      display: block;
+      width: 100%;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #E7E5DF;
+      padding: 12px;
+      font-size: 0.9rem;
+      border-radius: 4px;
+    }
+
+    /* 04. Field Log / Reviews */
+    .log-list {
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .log-item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border-hairline);
+      display: grid;
+      grid-template-columns: 160px 180px 1fr;
+      gap: 20px;
+      align-items: baseline;
+      font-size: 0.92rem;
+    }
+
+    .log-loc {
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .log-cat {
+      font-size: 0.82rem;
+      color: var(--accent-bronze);
+      font-weight: 600;
+    }
+
+    .log-desc {
+      color: var(--text-secondary);
+    }
+
+    /* Footer */
+    footer {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
       font-size: 0.85rem;
       color: var(--text-muted);
     }
 
-    /* Price & Quote Guide */
-    .price-table-wrap {
-      overflow-x: auto;
-      margin-bottom: 32px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 600px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-    }
-
-    th, td {
-      padding: 15px 18px;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.95rem;
-    }
-
-    th {
-      background: #0f172a;
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    tr:nth-child(even) {
-      background: #f8fafc;
-    }
-
-    .price-highlight {
-      font-weight: 800;
-      color: var(--primary);
-    }
-
-    /* Photo Quote Box */
-    .quote-guide-box {
-      background: #0f172a;
-      color: #ffffff;
-      border-radius: 14px;
-      padding: 36px 28px;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    .quote-guide-box h3 {
-      font-size: 1.45rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-      color: var(--accent);
-    }
-
-    .quote-guide-box p {
-      color: #cbd5e1;
-      font-size: 0.96rem;
-      margin-bottom: 18px;
-    }
-
-    .check-steps {
-      list-style: none;
-    }
-
-    .check-steps li {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 12px 16px;
-      border-radius: 8px;
-      margin-bottom: 10px;
-      font-size: 0.93rem;
-    }
-
-    .check-steps li strong {
-      color: var(--accent);
-      margin-right: 6px;
-    }
-
-    .quote-action-card {
-      background: #1e293b;
-      border: 1px solid rgba(245, 158, 11, 0.4);
-      border-radius: 12px;
-      padding: 24px;
-      text-align: center;
-    }
-
-    .quote-action-card .tel-num {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: #ffffff;
+    footer strong {
+      color: var(--text-primary);
+      font-weight: 600;
       display: block;
-      margin: 10px 0 18px;
-      letter-spacing: 0.5px;
+      margin-bottom: 6px;
     }
 
-    .sms-btn {
-      display: block;
-      width: 100%;
-      background: var(--accent);
-      color: #0f172a;
-      font-weight: 800;
-      padding: 14px;
-      border-radius: 8px;
-      margin-bottom: 10px;
-      font-size: 1rem;
-    }
-
-    .call-btn {
-      display: block;
-      width: 100%;
-      background: #334155;
-      color: #ffffff;
-      font-weight: 700;
-      padding: 12px;
-      border-radius: 8px;
-      font-size: 0.95rem;
-    }
-
-    /* Area & Footer */
-    .area-box {
-      margin-top: 40px;
-      padding: 24px;
-      background: var(--bg-light);
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      text-align: center;
-    }
-
-    .area-box h4 {
-      font-size: 1.05rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .area-box p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    footer {
-      background: #0f172a;
-      color: #94a3b8;
-      padding: 40px 20px 80px;
-      font-size: 0.88rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .footer-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .footer-inner strong {
-      color: #ffffff;
-      font-size: 1rem;
-      display: block;
-      margin-bottom: 8px;
-    }
-
-    /* Mobile Floating Bar */
-    .floating-bar {
+    /* Mobile Bottom Bar */
+    .mobile-dock {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
-      background: #0f172a;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      background: var(--bg-dark);
       display: grid;
       grid-template-columns: 1fr 1fr;
       z-index: 999;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .floating-bar a {
+    .mobile-dock a {
       padding: 15px 10px;
       text-align: center;
-      font-weight: 800;
-      font-size: 0.98rem;
+      font-size: 0.92rem;
+      font-weight: 600;
     }
 
-    .f-call {
-      background: #1e293b;
-      color: #ffffff;
+    .dock-call {
+      color: #FFFFFF;
+      border-right: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .f-sms {
-      background: var(--accent);
-      color: #0f172a;
+    .dock-sms {
+      background: var(--accent-bronze);
+      color: #FFFFFF;
     }
 
-    @media (max-width: 768px) {
-      .quote-guide-box {
+    @media (max-width: 900px) {
+      .nav-links, .brand-sub {
+        display: none;
+      }
+      .hero-grid, .pricing-layout {
         grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .metrics {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .metric-item:nth-child(3) {
+        border-left: none;
+        padding-left: 0;
+      }
+      .service-grid, .archive-grid {
+        grid-template-columns: 1fr;
+      }
+      .archive-card.featured {
+        grid-column: span 1;
+      }
+      .log-item {
+        grid-template-columns: 1fr;
+        gap: 6px;
       }
     }
 
-    @media (min-width: 769px) {
-      .floating-bar {
+    @media (min-width: 901px) {
+      .mobile-dock {
         display: none;
       }
       footer {
-        padding-bottom: 40px;
+        padding-bottom: 56px;
       }
     }
   </style>
@@ -556,239 +689,346 @@
 
   <!-- Header -->
   <header>
-    <div class="nav-inner">
-      <a href="#" class="logo">VIDEO<span>MEN</span> <small style="font-size:0.78rem; font-weight:500; color:#94a3b8;">비디오맨</small></a>
-      <a href="tel:010-8145-5425" class="nav-cta">즉시 상담 010-8145-5425</a>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-mark">
+          <svg width="18" height="18" viewBox="0 0 64 64" fill="none">
+            <path d="M16 18L32 48L48 18" stroke="#F7F6F2" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="21" r="4" fill="#C5A46D"/>
+          </svg>
+        </span>
+        <span class="brand-text">VIDEOMEN</span>
+        <span class="brand-sub">비디오폰 · 도어락 · 출입통제 엔지니어링</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">시공 분야</a>
+        <a href="#archive">현장 아카이브</a>
+        <a href="#pricing">표준 견적</a>
+        <a href="#logs">시공 기록</a>
+      </nav>
+      <a href="tel:010-8145-5425" class="nav-tel">010-8145-5425</a>
     </div>
   </header>
 
   <!-- Hero -->
   <section class="hero">
-    <div class="container">
-      <span class="hero-badge">서울 · 경기 · 인천 전 지역 신속 출장</span>
-      <h1>도어락 <em>무파손 개문</em>부터<br /><em>비디오폰 무선연동</em>까지 한 번에</h1>
-      <p>
-        비밀번호 분실·고장으로 잠긴 문, 훼손 없이 정밀 개문합니다.<br />
-        신규 도어락 설치 및 세대 내 월패드·비디오폰 문열림 연동 시공까지 깔끔하게 해결해 드립니다.
+    <span class="hero-eyebrow">SEOUL · GYEONGGI · INCHEON FIELD ENGINEERING</span>
+    <div class="hero-grid">
+      <h1>
+        문 손상 없는 비파괴 개문부터<br />
+        도어락·비디오폰 무선연동까지,<br />
+        정확한 진단으로 시공합니다.
+      </h1>
+      <div class="hero-right">
+        <p>
+          잠긴 현관문을 드릴로 뚫거나 문틀을 훼손하지 않습니다. 
+          현장 배선 방식과 문 규격을 먼저 진단한 뒤, 신규 도어락 설치 및 세대 내 비디오폰 문열림 연동까지 일관된 기준으로 마감합니다.
+        </p>
+        <div class="hero-actions">
+          <a href="sms:010-8145-5425?body=[VIDEOMEN 견적문의]%0A1. 지역:%0A2. 문/기기 사진 첨부%0A3. 희망 제품명:" class="btn-dark">문 사진 전송 · 즉시 견적 확인</a>
+          <a href="#pricing" class="btn-outline">표준 견적표 확인</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Metrics -->
+  <div class="metrics">
+    <div class="metric-item">
+      <span class="metric-val">5,000+</span>
+      <span class="metric-label">누적 도어락·월패드 현장 시공</span>
+    </div>
+    <div class="metric-item">
+      <span class="metric-val">100%</span>
+      <span class="metric-label">비파괴 정밀 개문 원칙 (기계식·디지털)</span>
+    </div>
+    <div class="metric-item">
+      <span class="metric-val">ALL BRAND</span>
+      <span class="metric-label">삼성·직방·게이트맨·코맥스·코콤·현대HT</span>
+    </div>
+    <div class="metric-item">
+      <span class="metric-val">FLAT RATE</span>
+      <span class="metric-label">사진 진단 후 추가금 없는 정찰제 견적</span>
+    </div>
+  </div>
+
+  <!-- 01. Core Services -->
+  <section id="services" class="section">
+    <div class="section-head">
+      <div>
+        <span class="section-num">01 / CORE DISCIPLINES</span>
+        <h2 class="section-title">세 가지 핵심 시공 원칙</h2>
+      </div>
+      <p class="section-sub">
+        불필요한 전체 교체를 권유하지 않습니다. 현장의 구조와 통신 규격에 맞는 가장 합리적인 솔루션을 제안합니다.
       </p>
-      <div class="hero-btns">
-        <a href="sms:010-8145-5425?body=[비디오맨 견적문의]%0A1. 지역:%0A2. 희망작업(개문/도어락/비디오폰연동):%0A3. 희망모델명:" class="btn-primary">📸 문 사진 보내고 바로 견적받기</a>
-        <a href="#price" class="btn-secondary">표준 견적 안내 보기</a>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-box">
+        <div>
+          <span class="service-index">DISCIPLINE I</span>
+          <h3>비파괴 정밀 개문</h3>
+          <p>
+            비밀번호 분실, 내부 기판 오류, 방전으로 잠긴 현관문과 방문을 파괴 없이 개문합니다. 개문 이후에도 기존 도어락을 그대로 사용하실 수 있습니다.
+          </p>
+        </div>
+        <ul class="spec-list">
+          <li>현관 디지털 도어락 무파손 개문</li>
+          <li>방문·욕실 모티스락 및 보조키 비파괴 해정</li>
+          <li>특수 실린더 및 방화문 손상 제로 원칙</li>
+        </ul>
+      </article>
+
+      <article class="service-box">
+        <div>
+          <span class="service-index">DISCIPLINE II</span>
+          <h3>디지털 도어락 정밀 설치</h3>
+          <p>
+            방화문 두께, 기존 타공 홀 위치, 문틀의 수직·수평 유격을 정밀하게 맞춘 뒤 보강판 마감과 데드볼트 잠금 테스트까지 완료합니다.
+          </p>
+        </div>
+        <ul class="spec-list">
+          <li>푸시풀 · 지문·얼굴인식 · 주키 · 보조키 전 기종</li>
+          <li>유리문·샷시문·슬라이딩 도어 전용 모델 시공</li>
+          <li>고객 직접 구매 제품(자재 보유 시) 순수 설치 지원</li>
+        </ul>
+      </article>
+
+      <article class="service-box">
+        <div>
+          <span class="service-index">DISCIPLINE III</span>
+          <h3>비디오폰 교체 및 무선연동</h3>
+          <p>
+            노후 인터폰·월패드 교체와 함께, 집 안에서 방문자 확인 후 버튼 하나로 현관 도어락을 열어주는 무선연동 송·수신 모듈을 매립 시공합니다.
+          </p>
+        </div>
+        <ul class="spec-list">
+          <li>아날로그(4선식) 및 디지털 홈네트워크 통신 구분</li>
+          <li>세대 ID 세팅 및 1층 공동현관 로비폰 연동 검증</li>
+          <li>비디오폰 + 도어락 + 무선연동기 통합 패키지</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 02. Field Archive (Photos 1~5) -->
+  <section id="archive" class="section">
+    <div class="section-head">
+      <div>
+        <span class="section-num">02 / FIELD ARCHIVE</span>
+        <h2 class="section-title">현장 시공 아카이브</h2>
+      </div>
+      <p class="section-sub">
+        배선 결선 상태, 타공 마감, 문틀 유격 조정 등 실제 출장 현장에서 직접 시공하고 검수한 결과물입니다.
+      </p>
+    </div>
+
+    <div class="archive-grid">
+      <!-- 사진 1 -->
+      <div class="archive-card featured">
+        <div class="archive-img">
+          <img src="images/work1.jpg" alt="비디오폰 도어락 무선연동 시공" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#888680;font-size:0.88rem;\'>FIELD PHOTO 01 — images/work1.jpg</span>';" />
+        </div>
+        <div class="archive-meta">
+          <span class="archive-tag">WIRELESS INTEGRATION · 비디오폰 무선연동</span>
+          <h4>세대 비디오폰 교체 및 도어락 원격 문열림 연동 시공</h4>
+          <p>비디오폰 내부 접점 배선 결선 및 도어락 수신 모듈 매립 장착 후 통화·문열림 작동 검수 완료</p>
+        </div>
+      </div>
+
+      <!-- 사진 2 -->
+      <div class="archive-card">
+        <div class="archive-img">
+          <img src="images/work2.jpg" alt="현관 도어락 무파손 개문" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#888680;font-size:0.88rem;\'>FIELD PHOTO 02 — images/work2.jpg</span>';" />
+        </div>
+        <div class="archive-meta">
+          <span class="archive-tag">NON-DESTRUCTIVE · 비파괴 개문</span>
+          <h4>잠긴 디지털 도어락 무파손 개문</h4>
+          <p>문틀 및 도어락 외관 손상 없이 개문 후 기존 기기 정상 작동 복구</p>
+        </div>
+      </div>
+
+      <!-- 사진 3 -->
+      <div class="archive-card">
+        <div class="archive-img">
+          <img src="images/work3.jpg" alt="푸시풀 지문인식 도어락 설치" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#888680;font-size:0.88rem;\'>FIELD PHOTO 03 — images/work3.jpg</span>';" />
+        </div>
+        <div class="archive-meta">
+          <span class="archive-tag">DOOR LOCK · 프리미엄 주키 설치</span>
+          <h4>푸시풀 지문인식 도어락 및 보강판 마감</h4>
+          <p>기존 타공 흔적을 가리는 전용 보강판 적용 및 데드볼트 유격 정밀 세팅</p>
+        </div>
+      </div>
+
+      <!-- 사진 4 -->
+      <div class="archive-card">
+        <div class="archive-img">
+          <img src="images/work4.jpg" alt="아파트 월패드 비디오폰 교체" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#888680;font-size:0.88rem;\'>FIELD PHOTO 04 — images/work4.jpg</span>';" />
+        </div>
+        <div class="archive-meta">
+          <span class="archive-tag">WALLPAD · 홈네트워크 교체</span>
+          <h4>아파트 노후 월패드 교체 및 세대 코드 설정</h4>
+          <p>단지 메인 통신 프로토콜 확인 후 경비실·공동현관 로비폰 연동 완료</p>
+        </div>
+      </div>
+
+      <!-- 사진 5 -->
+      <div class="archive-card">
+        <div class="archive-img">
+          <img src="images/work5.jpg" alt="유리문 샷시문 전용 도어락" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#888680;font-size:0.88rem;\'>FIELD PHOTO 05 — images/work5.jpg</span>';" />
+        </div>
+        <div class="archive-meta">
+          <span class="archive-tag">SPECIAL DOOR · 특수문 시공</span>
+          <h4>상가 유리문 · 샷시문 전용 도어락 설치</h4>
+          <p>양문형·외문형 유리문 전용 홀더 고정 및 개폐 센서 정렬</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Core 3 Services -->
-  <section id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">CORE SERVICES</span>
-        <h2 class="section-title">비디오맨 핵심 시공 분야</h2>
-        <p class="section-desc">불필요한 파손이나 과잉 교체를 권하지 않고, 현장 상황에 맞는 정확한 시공을 진행합니다.</p>
+  <!-- 03. Transparent Pricing & Photo Quote -->
+  <section id="pricing" class="section">
+    <div class="section-head">
+      <div>
+        <span class="section-num">03 / ESTIMATE & PRICING</span>
+        <h2 class="section-title">표준 시공 단가 및 사진 견적 안내</h2>
       </div>
-
-      <div class="services-grid">
-        <!-- 1. 무파손 개문 -->
-        <div class="service-card">
-          <span class="service-num">SERVICE 01</span>
-          <h3>도어락·방문 무파손 개문</h3>
-          <p>비밀번호 오류, 방전, 내부 잠금장치 고장 시 도어락과 방화문을 드릴로 뚫지 않고 특수 공구로 비파괴 개문합니다.</p>
-          <ul class="service-list">
-            <li>현관 디지털 도어락 비파괴 정밀 개문</li>
-            <li>방문·화장실 손잡이 및 보조키 무파손 열기</li>
-            <li>개문 후 기존 도어락 정상 재사용 가능</li>
-          </ul>
-        </div>
-
-        <!-- 2. 도어락 설치 -->
-        <div class="service-card">
-          <span class="service-num">SERVICE 02</span>
-          <h3>신규 도어락 정밀 설치</h3>
-          <p>주키, 보조키, 푸시풀, 얼굴인식·지문인식, 유리문·샷시문 전용 도어락까지 수평과 타공 규격에 맞춰 튼튼하게 시공합니다.</p>
-          <ul class="service-list">
-            <li>삼성 · 직방 · 게이트맨 · 솔리티 · 혜강 · 밀레 전 브랜드</li>
-            <li>기존 타공 흔적 가림판(보강판) 깔끔 마감</li>
-            <li>고객님 직접 구매 제품(자재 보유 시) 설치비만 시공 가능</li>
-          </ul>
-        </div>
-
-        <!-- 3. 비디오폰 연동 설치 -->
-        <div class="service-card">
-          <span class="service-num">SERVICE 03</span>
-          <h3>비디오폰 교체 및 문열림 연동</h3>
-          <p>집 안에서 방문자 확인 후 버튼 하나로 현관 도어락을 열어주는 무선 연동 모듈 설치 및 노후 비디오폰·월패드 교체를 진행합니다.</p>
-          <ul class="service-list">
-            <li>코맥스 · 코콤 · 삼성 · 현대HT · 경동나비엔 호환 시공</li>
-            <li>아날로그·디지털 방식 구분 및 세대 ID 세팅</li>
-            <li>비디오폰 + 도어락 + 무선연동기 일괄 세트 시공</li>
-          </ul>
-        </div>
-      </div>
+      <p class="section-sub">
+        현장 도착 후 불투명한 추가 비용을 청구하지 않습니다. 사전 안내드린 정찰제 금액 그대로 시공합니다.
+      </p>
     </div>
-  </section>
 
-  <!-- Portfolio (4~5 Photos) -->
-  <section id="portfolio" class="portfolio-sec">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">FIELD WORK</span>
-        <h2 class="section-title">실제 현장 시공 사례</h2>
-        <p class="section-desc">배선 정리부터 타공 마감, 연동 테스트까지 현장에서 직접 촬영한 시공 기록입니다.</p>
-      </div>
-
-      <div class="portfolio-grid">
-        <!-- 사진 1 -->
-        <div class="photo-card">
-          <div class="photo-box">
-            <img src="images/work1.jpg" alt="무파손 도어락 개문 현장" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#64748b;font-size:0.9rem;\'>사진 1 (images/work1.jpg)</span>';" />
-          </div>
-          <div class="photo-caption">
-            <strong>현관 도어락 무파손 개문</strong>
-            <span>문손상 없이 개문 완료 후 정상 작동 확인</span>
-          </div>
-        </div>
-
-        <!-- 사진 2 -->
-        <div class="photo-card">
-          <div class="photo-box">
-            <img src="images/work2.jpg" alt="푸시풀 도어락 신규 설치" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#64748b;font-size:0.9rem;\'>사진 2 (images/work2.jpg)</span>';" />
-          </div>
-          <div class="photo-caption">
-            <strong>푸시풀 지문인식 도어락 설치</strong>
-            <span>보강판 마감 및 데드볼트 잠금 유격 세팅</span>
-          </div>
-        </div>
-
-        <!-- 사진 3 -->
-        <div class="photo-card">
-          <div class="photo-box">
-            <img src="images/work3.jpg" alt="아파트 비디오폰 교체 시공" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#64748b;font-size:0.9rem;\'>사진 3 (images/work3.jpg)</span>';" />
-          </div>
-          <div class="photo-caption">
-            <strong>노후 비디오폰·월패드 교체</strong>
-            <span>세대 결선 작업 및 로비폰 통화·영상 테스트</span>
-          </div>
-        </div>
-
-        <!-- 사진 4 -->
-        <div class="photo-card">
-          <div class="photo-box">
-            <img src="images/work4.jpg" alt="비디오폰 도어락 무선연동 모듈 설치" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#64748b;font-size:0.9rem;\'>사진 4 (images/work4.jpg)</span>';" />
-          </div>
-          <div class="photo-caption">
-            <strong>비디오폰-도어락 무선연동 시공</strong>
-            <span>수신기·송신기 매립 장착 및 원격 문열림 연동</span>
-          </div>
-        </div>
-
-        <!-- 사진 5 -->
-        <div class="photo-card">
-          <div class="photo-box">
-            <img src="images/work5.jpg" alt="특수문 및 보조키 정밀 시공" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\'color:#64748b;font-size:0.9rem;\'>사진 5 (images/work5.jpg)</span>';" />
-          </div>
-          <div class="photo-caption">
-            <strong>유리문·샷시문 전용 도어락 시공</strong>
-            <span>문틀 규격 맞춤 브라켓 고정 및 개폐 테스트</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Price & Photo Quote Guide -->
-  <section id="price">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">TRANSPARENT PRICING</span>
-        <h2 class="section-title">표준 시공 견적 안내</h2>
-        <p class="section-desc">현장 도착 후 말 바꾸는 추가 요금 없이, 사전에 안내해 드린 정찰제 금액 그대로 시공합니다.</p>
-      </div>
-
-      <div class="price-table-wrap">
-        <table>
+    <div class="pricing-layout">
+      <div>
+        <table class="rate-table">
           <thead>
             <tr>
-              <th>작업 구분</th>
-              <th>상세 내용</th>
-              <th>기준 견적 (출장비 포함)</th>
+              <th>시공 항목</th>
+              <th>작업 범위</th>
+              <th style="text-align:right;">표준 견적 (출장비 포함)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>무파손 개문</strong></td>
-              <td>방문·화장실·일반 디지털 도어락 비파괴 개문 (특수키 별도)</td>
-              <td class="price-highlight">60,000원 ~ 100,000원</td>
+              <td><strong>비파괴 무파손 개문</strong></td>
+              <td>방문·화장실·일반 디지털 도어락 비파괴 개문</td>
+              <td class="rate-price">60,000원 ~ 100,000원</td>
             </tr>
             <tr>
-              <td><strong>도어락 설치 (설치비만)</strong></td>
-              <td>고객님 제품 보유 시 순수 시공비 (보강판 별도)</td>
-              <td class="price-highlight">50,000원 ~ 70,000원</td>
+              <td><strong>도어락 설치 (시공비만)</strong></td>
+              <td>고객님 제품 보유 시 순수 설치비 (보강판 별도)</td>
+              <td class="rate-price">50,000원 ~ 70,000원</td>
             </tr>
             <tr>
               <td><strong>도어락 교체 (제품+설치)</strong></td>
-              <td>보조키 / 주키 / 푸시풀 등급별 제품 포함 일괄 시공</td>
-              <td class="price-highlight">110,000원 ~ 350,000원</td>
+              <td>보조키 / 주키 / 푸시풀 등급별 제품 포함 시공</td>
+              <td class="rate-price">110,000원 ~ 350,000원</td>
             </tr>
             <tr>
-              <td><strong>비디오폰 교체 시공</strong></td>
-              <td>빌라 단독형(4선식) / 아파트 홈네트워크형 모델별 상이</td>
-              <td class="price-highlight">160,000원 ~ 380,000원</td>
+              <td><strong>비디오폰 · 월패드 교체</strong></td>
+              <td>빌라 단독형(4선식) / 아파트 디지털 홈넷 기종</td>
+              <td class="rate-price">160,000원 ~ 380,000원</td>
             </tr>
             <tr>
               <td><strong>비디오폰 ↔ 도어락 연동</strong></td>
-              <td>송·수신 무선연동 모듈 자재 및 배선 연결 시공</td>
-              <td class="price-highlight">70,000원 ~ 90,000원</td>
+              <td>무선연동 송·수신 모듈 자재 및 배선 연결 시공</td>
+              <td class="rate-price">70,000원 ~ 90,000원</td>
             </tr>
           </tbody>
         </table>
-      </div>
-
-      <!-- 문 사진 & 제품명 견적 안내 박스 -->
-      <div class="quote-guide-box">
-        <div>
-          <h3>📸 문 사진 + 제품명만 보내주시면 정확한 견적이 나옵니다!</h3>
-          <p>
-            문 두께, 기존 타공 구멍 위치, 비디오폰 배선 방식에 따라 호환 여부와 비용이 달라집니다.<br />
-            아래 3가지를 문자로 보내주시면 추가 비용 없는 확정 견적을 바로 회신해 드립니다.
-          </p>
-          <ul class="check-steps">
-            <li><strong>1. 현재 문 사진</strong> 문 전체 모습 + 기존 도어락(또는 비디오폰) 정면·측면 사진</li>
-            <li><strong>2. 희망 제품명</strong> 설치 원하시는 도어락·비디오폰 모델명 (미정 시 추천 가능)</li>
-            <li><strong>3. 방문 지역</strong> 시공받으실 동네명 (예: 구리시 인창동, 강서구 화곡동 등)</li>
-          </ul>
-        </div>
-
-        <div class="quote-action-card">
-          <span style="color:#94a3b8; font-size:0.9rem;">365일 친절 상담 · 세금계산서/영수증 발행</span>
-          <a href="tel:010-8145-5425" class="tel-num">010-8145-5425</a>
-          <a href="sms:010-8145-5425?body=[비디오맨 견적문의]%0A1. 지역:%0A2. 문/기기 사진 첨부%0A3. 희망 제품명:" class="sms-btn">문자 메시지로 사진 보내기</a>
-          <a href="tel:010-8145-5425" class="call-btn">전화 바로 연결하기</a>
-        </div>
-      </div>
-
-      <div class="area-box">
-        <h4>출장 가능 지역 안내</h4>
-        <p>
-          서울 전 지역 (강서·양천·구로·영등포·송파·강동·노원·중랑·광진·성동 등) · 
-          경기 전 지역 (구리·남양주·하남·성남·용인·수원·부천·광명·시흥·안산·고양·의정부 등) · 인천 전 지역 신속 방문
+        <p class="rate-note">
+          * 특수 수입 모티스락, 방화문 타공 확장, 보강판 추가 등 현장 여건에 따른 변동 사항은 사진 확인 단계에서 미리 고지해 드립니다. (세금계산서·현금영수증 발행 가능)
         </p>
+      </div>
+
+      <!-- 사진 & 제품명 견적 패널 -->
+      <div class="estimate-panel">
+        <span class="panel-eyebrow">PHOTO DIAGNOSIS</span>
+        <h3>문 사진과 제품명을 보내주시면 정확한 확정 견적을 안내합니다.</h3>
+        <p>
+          문 두께와 기존 타공 규격, 비디오폰 배선 방식에 따라 호환 모델이 달라집니다. 아래 3가지를 문자로 남겨주세요.
+        </p>
+
+        <div class="step-box">
+          <div class="step-row">
+            <span>01</span>
+            <div><strong>현재 문 사진</strong> — 문 전체 모습과 기존 도어락(또는 비디오폰) 정면·측면 사진</div>
+          </div>
+          <div class="step-row">
+            <span>02</span>
+            <div><strong>희망 제품명</strong> — 설치 원하시는 모델명 (미정 시 현장 맞춤 추천 가능)</div>
+          </div>
+          <div class="step-row">
+            <span>03</span>
+            <div><strong>방문 지역</strong> — 시공받으실 구·동 단위 주소</div>
+          </div>
+        </div>
+
+        <a href="tel:010-8145-5425" class="panel-tel">010-8145-5425</a>
+        <a href="sms:010-8145-5425?body=[VIDEOMEN 견적문의]%0A1. 방문 지역:%0A2. 문/기기 사진 첨부%0A3. 희망 제품명:" class="panel-btn-primary">문자로 사진·제품명 보내기</a>
+        <a href="tel:010-8145-5425" class="panel-btn-sub">직통 전화 상담 연결</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. Recent Field Logs -->
+  <section id="logs" class="section" style="border-bottom:none;">
+    <div class="section-head">
+      <div>
+        <span class="section-num">04 / RECENT FIELD LOGS</span>
+        <h2 class="section-title">최근 출장 시공 기록</h2>
+      </div>
+      <p class="section-sub">
+        서울 · 경기 · 인천 전 지역 당일 출장 및 예약 시공을 지원합니다.
+      </p>
+    </div>
+
+    <div class="log-list">
+      <div class="log-item">
+        <span class="log-loc">경기 구리시 인창동</span>
+        <span class="log-cat">비디오폰 + 무선연동</span>
+        <span class="log-desc">코맥스 7인치 비디오폰 교체 및 기존 삼성 푸시풀 도어락 문열림 무선연동 모듈 매립 시공</span>
+      </div>
+      <div class="log-item">
+        <span class="log-loc">서울 강서구 화곡동</span>
+        <span class="log-cat">비파괴 무파손 개문</span>
+        <span class="log-desc">비밀번호 오류로 잠긴 빌라 현관 디지털 도어락 비파괴 해정 및 초기화 세팅 완료</span>
+      </div>
+      <div class="log-item">
+        <span class="log-loc">경기 남양주시 다산동</span>
+        <span class="log-cat">도어락 정밀 설치</span>
+        <span class="log-desc">고객님 직접 구매 직방 푸시풀 도어락 설치, 보강판 마감 및 문틀 스트라이크 유격 조정</span>
+      </div>
+      <div class="log-item">
+        <span class="log-loc">서울 송파구 잠실동</span>
+        <span class="log-cat">월패드 호환 교체</span>
+        <span class="log-desc">노후 홈네트워크 월패드 철거 후 단지 디지털 통신 호환 모델 교체 및 로비폰 통화 검증</span>
+      </div>
+      <div class="log-item">
+        <span class="log-loc">인천 부평구 갈산동</span>
+        <span class="log-cat">무선연동 일괄 시공</span>
+        <span class="log-desc">신규 지문인식 주키 도어락 및 세대 비디오폰 문열림 연동 송·수신기 세트 시공</span>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <div class="footer-inner">
-      <strong>비디오맨 (VIDEOMEN) | 도어락 · 비디오폰 · 출입통제 전문</strong>
-      <p>대표번호: 010-8145-5425 | 업무내용: 무파손 개문, 디지털 도어락 설치, 비디오폰·월패드 교체 및 무선연동</p>
-      <p style="margin-top:8px;">© 2026 VIDEOMEN. All rights reserved.</p>
+    <div>
+      <strong>VIDEOMEN | 비디오맨</strong>
+      <p>비파괴 도어락 개문 · 디지털 도어락 설치 · 비디오폰·월패드 교체 및 문열림 무선연동</p>
+      <p style="margin-top:4px;">출장 지역: 서울특별시 · 경기도 · 인천광역시 전 지역 | 상담 및 견적: 010-8145-5425</p>
+    </div>
+    <div style="text-align:right;">
+      <p>© 2026 VIDEOMEN. All rights reserved.</p>
     </div>
   </footer>
 
   <!-- Mobile Bottom Bar -->
-  <div class="floating-bar">
-    <a href="tel:010-8145-5425" class="f-call">📞 전화 상담</a>
-    <a href="sms:010-8145-5425?body=[비디오맨 견적문의]%0A1. 지역:%0A2. 문 사진 첨부%0A3. 희망 모델명:" class="f-sms">📸 사진 견적문의</a>
+  <div class="mobile-dock">
+    <a href="tel:010-8145-5425" class="dock-call">전화 상담</a>
+    <a href="sms:010-8145-5425?body=[VIDEOMEN 견적문의]%0A1. 지역:%0A2. 문 사진 첨부%0A3. 희망 제품명:" class="dock-sms">사진 · 제품명 견적문의</a>
   </div>
 
 </body>
