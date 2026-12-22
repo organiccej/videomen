@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://organiccej.github.io/videomen/sitemap.xml
