@@ -14,7 +14,7 @@
   <meta property="og:title" content="도어락 교체 비용, 보조키·주키·푸시풀 차이" />
   <meta property="og:description" content="도어락 교체 비용은 제품 포함 11만~35만 원입니다. 보조키, 주키, 푸시풀이 왜 다른지, 비용이 더 드는 경우와 줄이는 방법을 정리했습니다." />
   <meta property="og:url" content="https://organiccej.github.io/videomen/post-doorlock-price.html" />
-  <meta property="og:image" content="https://organiccej.github.io/videomen/images/work2.jpg" />
+  <meta property="og:image" content="https://organiccej.github.io/videomen/assets/hook-post-doorlock-price-og.jpg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -26,7 +26,7 @@
       "@type": "BlogPosting",
       "headline": "도어락 교체 비용, 종류별로 얼마나 다를까",
       "description": "도어락 교체 비용은 제품 포함 11만~35만 원입니다. 보조키, 주키, 푸시풀이 왜 다른지, 비용이 더 드는 경우와 줄이는 방법을 정리했습니다.",
-      "image": "https://organiccej.github.io/videomen/images/work2.jpg",
+      "image": "https://organiccej.github.io/videomen/assets/hook-post-doorlock-price-og.jpg",
       "datePublished": "2026-12-23",
       "dateModified": "2026-12-23",
       "author": {
@@ -710,6 +710,22 @@
     .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
     @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 24px 14px; } .board-list .board-title { font-size: 0.95rem; } .hook { border-radius: 14px; } }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -728,6 +744,7 @@
       <nav class="crumb" aria-label="현재 위치"><a href="index.html">도어락 교체·설치</a> &gt; <a href="index.html#posts">도어락 글</a></nav>
       <h1>도어락 교체 비용, 종류별로 얼마나 다를까</h1>
       <p class="date"><time datetime="2026-12-23">2026.12.23</time> 작성</p>
+      <figure class="hook-fig"><span class="hook"><img src="assets/hook-post-doorlock-price.jpg" alt="도어락 교체 비용 종류마다 얼마일까?" fetchpriority="high" /><video data-src="assets/hook-post-doorlock-price.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span></figure>
       <p class="answer">도어락 교체 비용은 제품을 포함해 11만~35만 원이고, 직접 산 제품을 달기만 하면 5만~7만 원입니다. 금액은 제품 종류와 문에 난 구멍이 맞는지에 따라 달라집니다.</p>
       <h2>작업별 비용</h2>
       <div class="table-wrap"><table style="min-width: 0;"><thead><tr><th scope="col">작업</th><th scope="col">범위</th><th scope="col">비용 (출장비 포함)</th></tr></thead><tbody>
@@ -767,5 +784,20 @@
     <p class="others" style="margin: 14px 0 0;">마이홈 리페어 랩의 다른 작업<br /><a href="https://organiccej.github.io/maru/">마루 부분 교체</a> <a href="https://organiccej.github.io/deck/">데크 교체·시공</a> <a href="https://organiccej.github.io/Bollardkiller/">주차장 볼라드 설치</a></p>
   </footer>
   <div class="callbar"><a href="tel:010-8424-5425">전화하기</a><a href="index.html#quote">견적 문의</a></div>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>

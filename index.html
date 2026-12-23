@@ -14,7 +14,7 @@
   <meta property="og:title" content="도어락 교체·설치 비용, 잠긴 문 열기" />
   <meta property="og:description" content="도어락 교체는 제품 포함 11만~35만 원, 설치만은 5만~7만 원입니다. 푸시풀, 주키, 보조키, 유리문 도어락까지 서울·경기·인천 출장." />
   <meta property="og:url" content="https://organiccej.github.io/videomen/" />
-  <meta property="og:image" content="https://organiccej.github.io/videomen/images/work2.jpg" />
+  <meta property="og:image" content="https://organiccej.github.io/videomen/assets/hook-hero-og.jpg" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
@@ -709,6 +709,22 @@
     .videos iframe { width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 16px; background: #18181B; display: block; }
     @media (max-width: 680px) { .videos { grid-template-columns: 1fr 1fr; } .videos > :nth-child(3) { display: none; } }
   </style>
+  <style id="hook-css">
+    .hook { position: relative; display: block; overflow: hidden; background: #18181B; border-radius: 18px; aspect-ratio: 1 / 1; }
+    .hook img, .hook video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hook video { opacity: 0; } .hook.on video { opacity: 1; }
+    .showcase-card .hook { position: absolute; inset: 0; border-radius: inherit; aspect-ratio: auto; }
+    .showcase-card .hook img, .showcase-card .hook video { object-position: 50% 0; }
+    .post .hook-fig { max-width: 440px; margin: 20px auto 24px; }
+    .board-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 28px 22px; border-top: 0; }
+    .board-list .board-item { border: 0; padding: 0; min-width: 0; }
+    .board-list .board-link { display: block; padding: 0; background: none; }
+    .board-list .board-link:hover { background: none; } .board-list .board-link:hover .board-title { text-decoration: underline; text-underline-offset: 4px; }
+    .board-list .board-link > div { display: block; margin-top: 14px; }
+    .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
+    .board-list .board-date { display: block; margin-top: 6px; }
+    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 24px 14px; } .board-list .board-title { font-size: 0.95rem; } .hook { border-radius: 14px; } }
+  </style>
 </head>
 <body>
   <header class="header">
@@ -730,7 +746,8 @@
       <p class="hero-desc">마이홈 리페어 랩은 문 사진을 보고 맞는 도어락과 비용을 먼저 안내합니다. 직접 산 도어락 설치와 고장 난 도어락 때문에 잠긴 문도 봐 드립니다.<br /><strong style="color: var(--ink);">하루 7~8건, 집수리 현장 누적 5,000건</strong></p>
       <div class="hero-actions"><a class="btn-primary" href="#quote">사진으로 견적 문의</a><a class="btn-secondary" href="#price">비용표 보기</a></div>
     </div>
-    <a class="showcase-card" href="post-doorlock-price.html"><img class="showcase-img" style="animation: none; opacity: 1;" src="images/work2.jpg" fetchpriority="high" alt="보강판 위에 설치한 푸시풀 도어락" />
+    <a class="showcase-card" href="post-doorlock-price.html">
+      <span class="hook"><img src="assets/hook-hero.jpg" alt="도어락 교체 비용 도어락 교체 얼마일까?" fetchpriority="high" /><video data-src="assets/hook-hero.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span>
       <div class="showcase-caption"><span>보강판을 대고 단 푸시풀</span><span>자세히 →</span></div></a>
   </div></section>
   <section class="section" id="check" style="padding-top: 12px;"><div class="container"><div class="board-card">
@@ -770,7 +787,7 @@
   </div></section>
   <section class="section" id="posts" style="padding-bottom: 16px;"><div class="container"><div class="board-card"><h2 class="sec-title" style="margin-bottom: 18px;">알아두면 좋은 글</h2><ul class="board-list">
       <!-- 새 글 추가: 아래 <li>부터 </li>까지 한 줄을 복사해 이 줄 바로 밑에 붙이고 내용을 바꾸세요 -->
-      <li class="board-item"><a class="board-link" href="post-doorlock-price.html"><div><span class="board-tag">비용</span><span class="board-title">도어락 교체 비용, 종류별로 얼마나 다를까</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
+      <li class="board-item"><a class="board-link" href="post-doorlock-price.html"><span class="hook"><img src="assets/hook-post-doorlock-price.jpg" alt="도어락 교체 비용 종류마다 얼마일까?" loading="lazy" /><video data-src="assets/hook-post-doorlock-price.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><div><span class="board-tag">비용</span><span class="board-title">도어락 교체 비용, 종류별로 얼마나 다를까</span></div><time class="board-date" datetime="2026-12-23">2026.12.23</time></a></li>
   </ul></div></div></section>
   <section class="section faq" id="faq" style="padding-top: 16px; padding-bottom: 16px;"><div class="container"><div class="board-card">
     <h2 class="sec-title" style="margin-bottom: 18px;">자주 묻는 질문</h2>
@@ -835,5 +852,20 @@
     });
   })();
 </script>
+  <script id="hook-js">
+  (function () {
+    var v = document.querySelectorAll('.hook video');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var m = e.target.querySelector('video');
+        if (!e.isIntersecting) { m.pause(); return; }
+        if (!m.src) { m.src = m.getAttribute('data-src'); m.addEventListener('playing', function () { m.parentNode.classList.add('on'); }); }
+        var p = m.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: 0.25 });
+    v.forEach(function (m) { m.muted = true; o.observe(m.parentNode); });
+  })();
+  </script>
 </body>
 </html>
