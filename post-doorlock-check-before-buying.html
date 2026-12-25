@@ -728,8 +728,30 @@
     .board-list .board-link > div { display: block; margin-top: 14px; }
     .board-list .board-title { display: block; margin-top: 8px; white-space: normal; line-height: 1.45; }
     .board-list .board-date { display: block; margin-top: 6px; }
-    @media (max-width: 680px) { .board-list { grid-template-columns: 1fr 1fr; gap: 26px 16px; } .board-card { padding: 22px 16px; } .hook { border-radius: 16px; } }
-    @media (max-width: 560px) { .board-list { grid-template-columns: 1fr; gap: 34px; } .board-list .board-title { font-size: 1.08rem; } }
+    .work-grid:has(> .work-card:nth-child(3)) { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .work-grid:has(> .work-card:nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-img-box { height: 190px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body { padding: 16px 18px 18px; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body h3 { font-size: 1.08rem; line-height: 1.4; }
+    .work-grid:has(> .work-card:nth-child(3)) .work-body p { font-size: 0.95rem; }
+    @media (max-width: 1000px) { .work-grid.work-grid.work-grid:has(> .work-card) { grid-template-columns: 1fr 1fr; gap: 16px; } }
+    @media (max-width: 680px) {
+      .work-grid.work-grid.work-grid:has(> .work-card) { gap: 12px; }
+      .work-grid.work-grid:has(> .work-card) .work-img-box { height: 118px; }
+      .work-grid.work-grid:has(> .work-card) .work-card { border-radius: 16px; }
+      .work-grid.work-grid:has(> .work-card) .work-card:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+      .work-grid.work-grid:has(> .work-card) .work-card:first-child:nth-last-child(odd) .work-img-box { height: 180px; }
+      .work-grid.work-grid:has(> .work-card) .work-body { padding: 12px 12px 14px; }
+      .work-grid.work-grid:has(> .work-card) .work-body h3 { font-size: 1rem; line-height: 1.4; margin: 2px 0 0; }
+      .work-grid.work-grid:has(> .work-card) .work-meta { font-size: 0.85rem; margin: 0; }
+      .work-grid.work-grid:has(> .work-card) .work-body p, .work-grid.work-grid:has(> .work-card) .work-more { display: none; }
+      .work-grid.work-grid:has(> .work-card) .work-img-box span { top: 8px; left: 8px; padding: 3px 8px; font-size: 0.75rem; }
+      .board-list { grid-template-columns: 1fr 1fr; gap: 24px 12px; }
+      .board-list .board-item:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+      .board-list .board-title { font-size: 0.98rem; } .board-list .board-item:first-child:nth-last-child(odd) .board-title { font-size: 1.12rem; }
+      .board-list .board-link > div { margin-top: 10px; }
+      .board-card { padding: 22px 14px; } .hook { border-radius: 14px; }
+    }
   </style>
 </head>
 <body>
